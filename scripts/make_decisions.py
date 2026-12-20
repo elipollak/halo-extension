@@ -49,7 +49,7 @@ with open(W / "moments.csv", "w", newline="") as f:
 with open(W / "decisions.csv", "w", newline="") as f:
     out = csv.writer(f)
     out.writerow(["model", "effort", "condition", "batch", "moment", "label", "answered", "action_level", "no_answer_reason",
-                  "lookups", "input_tokens", "output_tokens", "thinking_tokens", "seconds", "lenient_lookups"])
+                  "lookups", "input_tokens", "output_tokens", "thinking_tokens", "seconds", "lenient_lookups", "lookup_errors_returned"])
     for folder in sorted((W / "results").iterdir()):
         parts = folder.name.split("__")
         if not folder.is_dir() or parts[-1] not in TAGS:
@@ -67,4 +67,5 @@ with open(W / "decisions.csv", "w", newline="") as f:
             out.writerow([parts[0], parts[1], condition, batch_of[k], "__".join(k), frozen[k]["label"],
                           int(answered), a.get("action_intensity") if answered else "", no_answer_reason(a),
                           len(a.get("inspection_trace", [])), use("input_tokens"), use("completion_tokens"),
-                          use("reasoning_tokens"), r.get("seconds"), int(r.get("lenient_lookups", False))])
+                          use("reasoning_tokens"), r.get("seconds"), int(r.get("lenient_lookups", False)),
+                          int(r.get("lookup_errors_returned", False))])

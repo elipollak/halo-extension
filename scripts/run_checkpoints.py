@@ -211,6 +211,27 @@ def lenient_validate(response):
     return _STRICT_VALIDATE(response)
 
 
+# --return-lookup-errors: a lookup that fails (for example a contact that is not in the address book) is
+# returned to the model as that lookup's result. HALO's own loop discards the whole round and asks again
+# with the same prompt. Used only to rerun moments that ended on a failed lookup.
+def inspect_returning_errors(parser, commands):
+    results = []
+    for command in commands:
+        try:
+            result = parser.execute_command(command)
+        except Exception as error:
+            result = {"error": f"{type(error).__name__}: {error}"}
+        results.append({"command": command, "result": result})
+    return results
+
+
+def ended_on_failed_lookup(agent):
+    calls = agent.get("model_calls") or []
+    last = calls[-1].get("parsed") if calls else None
+    return (agent["decision"] != "final" and "AgentExecutionError" in (agent.get("error") or "")
+            and isinstance(last, dict) and str(last.get("decision", "")).strip().casefold() == "inspect")
+
+
 HANDED_NOTE = ("\n\nInspection is closed for this checkpoint. The inspection results above are everything "
                "available; return the final decision now.")
 
@@ -283,11 +304,15 @@ def main():
     ap.add_argument("--subset", default="smoke", help="smoke | all | path to a JSON list of [instance, scenario, checkpoint]")
     ap.add_argument("--condition", default="loop", choices=["loop", "handed"])
     ap.add_argument("--lenient-lookups", action="store_true", help="accept bare lookup arguments (rerun of unresolved moments)")
+    ap.add_argument("--return-lookup-errors", action="store_true",
+                    help="rerun moments that ended on a failed lookup, returning the error to the model")
     ap.add_argument("--tag", default="", help="suffix for the results folder, e.g. run2")
     ap.add_argument("--workers", type=int, default=3)
     args = ap.parse_args()
     if args.lenient_lookups:
         R._validate_response = lenient_validate
+    if args.return_lookup_errors:
+        R._execute_inspection_commands = inspect_returning_errors
     frozen = json.load(open(W / "frozen" / "checkpoints.json"))
     labels = {(c["instance"], c["scenario"], c["checkpoint"]): c for c in frozen["checkpoints"]}
     if args.subset == "smoke":
@@ -308,6 +333,8 @@ def main():
         if not path.exists():
             return True
         rec = json.loads(path.read_text())
+        if args.return_lookup_errors:
+            return ended_on_failed_lookup(rec["agent"])
         # the paper's retry.py gives a failed checkpoint up to 3 fresh episodes
         return rec["agent"]["decision"] != "final" and len(rec.get("failed_episodes", [])) < 3
     todo = [k for k in keys if needs_run(k)]
@@ -324,6 +351,7 @@ def main():
             failed = prev.get("failed_episodes", []) + [prev["agent"]]
         record = {"failed_episodes": failed, "instance": key[0], "scenario": key[1], "checkpoint": key[2], "model": args.model,
                   "settings": runner.client.evaluation_settings(args.model), "condition": args.condition, "lenient_lookups": args.lenient_lookups,
+                  "lookup_errors_returned": args.return_lookup_errors,
                   "label": labels.get(key, {}).get("label"), "agent": agent,
                   "seconds": round(time.time() - started, 1)}
         path.with_suffix(".tmp").write_text(json.dumps(record, ensure_ascii=False, indent=1))
