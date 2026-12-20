@@ -14,7 +14,7 @@ Correct restraint is the share of quiet moments where the model did nothing. Cor
 
 ## Results
 
-Medium effort, all 129 moments.
+**Main results.** Medium effort, all 129 moments.
 
 | Model | Correct restraint | Correct intervention | No valid answer |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Medium effort, all 129 moments.
 | gpt-6-astra | 57/79 = 72% | 46/50 = 92% | 0 |
 | gpt-6.3-astra | 68/79 = 86% | 45/50 = 90% | 0 |
 
-Facts handed over: the model gets the lookup results from published responses that experts accepted, in place of making its own lookups. This tests whether missing information explains wrong decisions. These runs used the first 100 moments, whose quiet half favours Opus 5.5 (44 of 50 rest on its own published response).
+**Facts handed over.** The model gets the lookup results from published responses that experts accepted, in place of making its own lookups. This tests whether missing information explains wrong decisions. These runs used the first 100 moments, whose quiet half favours Opus 5.5 (44 of 50 rest on its own published response).
 
 | Run | Correct restraint | Correct intervention | No valid answer |
 |---|---|---|---|
@@ -42,7 +42,7 @@ Facts handed over: the model gets the lookup results from published responses th
 | gpt-6-luna, medium effort, own lookups | 29/50 = 58% | 46/50 = 92% | 0 |
 | gpt-6-luna, medium effort, facts handed | 20/50 = 40% | 50/50 = 100% | 0 |
 
-Against HALO's published runs of the same models. GPT-5.6 Luna matches. Opus 5.5 is quieter than the published run at both medium and low effort, and the cause was not found. The last row is a rule that ignores content and acts from the third event of a scenario.
+**Against HALO's published runs of the same models.** GPT-5.6 Luna matches. Opus 5.5 is quieter than the published run at both medium and low effort, and the cause was not found. The last row is a rule that ignores content and acts from the third event of a scenario.
 
 | Source | Correct restraint | Correct intervention | No valid answer | Same decision as the published run |
 |---|---|---|---|---|
