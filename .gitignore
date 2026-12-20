@@ -1,0 +1,9 @@
+HALO/
+results/
+empty-cwd/
+codex-home/
+frozen/handed_facts.json
+frozen/pilot100.json
+frozen/test8.json
+__pycache__/
+.DS_Store

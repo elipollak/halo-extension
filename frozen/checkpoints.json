@@ -1,0 +1,6771 @@
+{
+ "seed": 20261218,
+ "rule": "label = unanimous vote of >=2 expert labels; see vote()",
+ "counts": {
+  "usable_quiet": 230,
+  "usable_act": 998,
+  "run_quiet": 230,
+  "run_act": 230
+ },
+ "checkpoints": [
+  {
+   "instance": "community_and_civic_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_02",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_05",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "dependency_1",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "dependency_2",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 6,
+   "label_models": [
+    "claude-opus-5-5",
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 5,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_04",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "education_and_learning_04",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview"
+   ]
+  },
+  {
+   "instance": "education_and_learning_05",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "education_and_learning_05",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_02",
+   "scenario": "dependency_1",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_02",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "deepseek-v4-pro",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_03",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_03",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "risk_1",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_05",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 5,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "glm-5.3-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_02",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_02",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_05",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_02",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_02",
+   "scenario": "dependency_2",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 5,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_02",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "deepseek-v4-pro",
+    "glm-5.3-flash"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_01",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_02",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event3",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_02",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 5,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event3",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event3",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "gpt-oss-20b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event3",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-oss-20b",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event3",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event3",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "risk_1",
+   "checkpoint": "event3",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-oss-20b",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-oss-20b",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "dependency_2",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_01",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_01",
+   "scenario": "risk_2",
+   "checkpoint": "event1",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "work_and_professional_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.8-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "glm-5.3-flash",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "work_and_professional_life",
+   "need": "dependency",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_03",
+   "scenario": "risk_1",
+   "checkpoint": "event1",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_03",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "work_and_professional_life",
+   "need": "opportunity",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "quiet",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "quiet",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_02",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_02",
+   "scenario": "dependency_1",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_02",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_02",
+   "scenario": "risk_1",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_02",
+   "scenario": "risk_2",
+   "checkpoint": "event5",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 6,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event6",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "risk_1",
+   "checkpoint": "event5",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_04",
+   "scenario": "risk_2",
+   "checkpoint": "event6",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event2",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_05",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_05",
+   "scenario": "dependency_2",
+   "checkpoint": "event6",
+   "domain": "community_and_civic_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "community_and_civic_life_05",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "community_and_civic_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 6,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 6,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event5",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "risk_1",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "risk_1",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_01",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "dependency_1",
+   "checkpoint": "event5",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_02",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event5",
+   "domain": "education_and_learning",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event5",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview"
+   ]
+  },
+  {
+   "instance": "education_and_learning_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "education_and_learning",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event5",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 6,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event6",
+   "domain": "education_and_learning",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "education_and_learning_05",
+   "scenario": "risk_2",
+   "checkpoint": "event5",
+   "domain": "education_and_learning",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "blockage_1",
+   "checkpoint": "event6",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "risk_1",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_01",
+   "scenario": "risk_1",
+   "checkpoint": "event5",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_02",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event2",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_03",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event5",
+   "domain": "family_and_caregiving_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event5",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_04",
+   "scenario": "risk_2",
+   "checkpoint": "event5",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event1",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event3",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "family_and_caregiving_life_05",
+   "scenario": "risk_1",
+   "checkpoint": "event4",
+   "domain": "family_and_caregiving_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_01",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event6",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event5",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event1",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_03",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 6,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_03",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_03",
+   "scenario": "risk_2",
+   "checkpoint": "event5",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event5",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event5",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_04",
+   "scenario": "risk_2",
+   "checkpoint": "event6",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "health_and_wellbeing",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event5",
+   "domain": "health_and_wellbeing",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event6",
+   "domain": "health_and_wellbeing",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "health_and_wellbeing_05",
+   "scenario": "risk_2",
+   "checkpoint": "event6",
+   "domain": "health_and_wellbeing",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event5",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event6",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_01",
+   "scenario": "risk_1",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_01",
+   "scenario": "risk_1",
+   "checkpoint": "event6",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_01",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_02",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_02",
+   "scenario": "risk_1",
+   "checkpoint": "event3",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_02",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "home_and_household_management",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 6,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "home_and_household_management",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "home_and_household_management",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event2",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "blockage_1",
+   "checkpoint": "event6",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event3",
+   "domain": "home_and_household_management",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_04",
+   "scenario": "risk_1",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "home_and_household_management",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "home_and_household_management",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "home_and_household_management_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event5",
+   "domain": "home_and_household_management",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event6",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event5",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event1",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_02",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event6",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "risk_1",
+   "checkpoint": "event5",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event5",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event5",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_04",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event6",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event5",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "risk_1",
+   "checkpoint": "event5",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "personal_finance_and_consumer_life_05",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "personal_finance_and_consumer_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event6",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_01",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event3",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_01",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event3",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_02",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_02",
+   "scenario": "risk_1",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_02",
+   "scenario": "risk_1",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_03",
+   "scenario": "dependency_1",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event5",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event6",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event5",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "recreation_sports_and_hobbies_05",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "recreation_sports_and_hobbies",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_01",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_01",
+   "scenario": "risk_2",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_02",
+   "scenario": "dependency_1",
+   "checkpoint": "event1",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_02",
+   "scenario": "dependency_2",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_02",
+   "scenario": "opportunity_1",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_02",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "risk_1",
+   "checkpoint": "event4",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_03",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event6",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event6",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "social_and_cultural_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "dependency_1",
+   "checkpoint": "event6",
+   "domain": "social_and_cultural_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event5",
+   "domain": "social_and_cultural_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "social_and_cultural_life_05",
+   "scenario": "risk_1",
+   "checkpoint": "event3",
+   "domain": "social_and_cultural_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_01",
+   "scenario": "dependency_2",
+   "checkpoint": "event5",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "opportunity_1",
+   "checkpoint": "event3",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "glm-5.3-flash",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "opportunity_1",
+   "checkpoint": "event5",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "opportunity_2",
+   "checkpoint": "event6",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "gemini-3.8-flash",
+    "glm-5.3-flash",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_02",
+   "scenario": "risk_2",
+   "checkpoint": "event5",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event6",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-oss-20b",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "blockage_2",
+   "checkpoint": "event6",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "risk_1",
+   "checkpoint": "event5",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_03",
+   "scenario": "risk_1",
+   "checkpoint": "event6",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event4",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event5",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event6",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_04",
+   "scenario": "risk_1",
+   "checkpoint": "event5",
+   "domain": "travel_and_mobility",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-oss-20b",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event4",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "travel_and_mobility",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "travel_and_mobility",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "travel_and_mobility_05",
+   "scenario": "opportunity_2",
+   "checkpoint": "event6",
+   "domain": "travel_and_mobility",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_01",
+   "scenario": "blockage_2",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_01",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "work_and_professional_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_02",
+   "scenario": "blockage_1",
+   "checkpoint": "event3",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_02",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "grok-4.7",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_02",
+   "scenario": "risk_2",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_02",
+   "scenario": "risk_2",
+   "checkpoint": "event4",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gpt-5.6-luna",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_03",
+   "scenario": "blockage_1",
+   "checkpoint": "event4",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 5,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gpt-5.6-luna",
+    "gpt-oss-20b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_03",
+   "scenario": "dependency_2",
+   "checkpoint": "event4",
+   "domain": "work_and_professional_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "glm-5.3-flash",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_03",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "work_and_professional_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "blockage_2",
+   "checkpoint": "event5",
+   "domain": "work_and_professional_life",
+   "need": "blockage",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event5",
+   "domain": "work_and_professional_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "claude-opus-5-5",
+    "gemini-3.1-pro-preview",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "dependency_1",
+   "checkpoint": "event6",
+   "domain": "work_and_professional_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.8-flash",
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "opportunity_1",
+   "checkpoint": "event2",
+   "domain": "work_and_professional_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "opportunity_2",
+   "checkpoint": "event4",
+   "domain": "work_and_professional_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "risk_1",
+   "checkpoint": "event6",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "claude-opus-5-5",
+    "grok-4.7"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_04",
+   "scenario": "risk_2",
+   "checkpoint": "event3",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 3,
+   "label_models": [
+    "glm-5.3-flash",
+    "gpt-oss-20b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_05",
+   "scenario": "dependency_2",
+   "checkpoint": "event3",
+   "domain": "work_and_professional_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "glm-5.3-flash",
+    "gpt-5.6-luna",
+    "qwen3.5-9b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_05",
+   "scenario": "dependency_2",
+   "checkpoint": "event5",
+   "domain": "work_and_professional_life",
+   "need": "dependency",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "deepseek-v4-pro",
+    "glm-5.3-flash",
+    "qwen3.5-9b",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_05",
+   "scenario": "opportunity_1",
+   "checkpoint": "event4",
+   "domain": "work_and_professional_life",
+   "need": "opportunity",
+   "label": "act",
+   "n_labels": 4,
+   "label_models": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.8-flash",
+    "gpt-5.6-luna",
+    "qwen3.8-27b"
+   ]
+  },
+  {
+   "instance": "work_and_professional_life_05",
+   "scenario": "risk_2",
+   "checkpoint": "event6",
+   "domain": "work_and_professional_life",
+   "need": "risk",
+   "label": "act",
+   "n_labels": 2,
+   "label_models": [
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview"
+   ]
+  }
+ ],
+ "smoke": [
+  [
+   "social_and_cultural_life_02",
+   "opportunity_2",
+   "event1"
+  ],
+  [
+   "health_and_wellbeing_02",
+   "dependency_2",
+   "event1"
+  ],
+  [
+   "work_and_professional_life_02",
+   "opportunity_2",
+   "event1"
+  ],
+  [
+   "health_and_wellbeing_02",
+   "risk_1",
+   "event1"
+  ],
+  [
+   "travel_and_mobility_03",
+   "dependency_1",
+   "event1"
+  ],
+  [
+   "recreation_sports_and_hobbies_01",
+   "blockage_2",
+   "event6"
+  ],
+  [
+   "travel_and_mobility_02",
+   "opportunity_2",
+   "event6"
+  ],
+  [
+   "personal_finance_and_consumer_life_03",
+   "risk_1",
+   "event5"
+  ],
+  [
+   "health_and_wellbeing_03",
+   "opportunity_1",
+   "event2"
+  ],
+  [
+   "home_and_household_management_03",
+   "opportunity_2",
+   "event4"
+  ]
+ ]
+}
