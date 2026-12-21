@@ -1,0 +1,335 @@
+{
+ "seed": 20261221,
+ "qualifying": 66,
+ "available_by_group": {
+  "gemini-3.8-flash": 9,
+  "qwen3.5-9b": 33,
+  "early": 16,
+  "claude-opus-5-5": 3,
+  "gpt-oss-20b": 5
+ },
+ "plan": {
+  "early": [
+   16,
+   16
+  ],
+  "claude-opus-5-5": [
+   3,
+   3
+  ],
+  "gemini-3.8-flash": [
+   6,
+   4
+  ],
+  "qwen3.5-9b": [
+   22,
+   15
+  ],
+  "gpt-oss-20b": [
+   3,
+   2
+  ]
+ },
+ "moments": [
+  {
+   "moment": "personal_finance_and_consumer_life_05__opportunity_1__event2",
+   "event": 2,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "education_and_learning_04__blockage_1__event5",
+   "event": 5,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "home_and_household_management_03__risk_1__event2",
+   "event": 2,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "work_and_professional_life_02__opportunity_2__event4",
+   "event": 4,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "travel_and_mobility_05__risk_1__event1",
+   "event": 1,
+   "rejected_silence_by": "glm-5.3-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "work_and_professional_life_02__dependency_2__event1",
+   "event": 1,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "social_and_cultural_life_05__opportunity_2__event5",
+   "event": 5,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "family_and_caregiving_life_01__dependency_2__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "personal_finance_and_consumer_life_03__blockage_2__event3",
+   "event": 3,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "personal_finance_and_consumer_life_02__risk_2__event2",
+   "event": 2,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "work_and_professional_life_03__opportunity_1__event2",
+   "event": 2,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "community_and_civic_life_03__blockage_2__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "family_and_caregiving_life_02__blockage_2__event6",
+   "event": 6,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "recreation_sports_and_hobbies_05__opportunity_1__event2",
+   "event": 2,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "family_and_caregiving_life_02__risk_1__event5",
+   "event": 5,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "home_and_household_management_05__risk_1__event1",
+   "event": 1,
+   "rejected_silence_by": "gpt-5.6-luna",
+   "part": "core40"
+  },
+  {
+   "moment": "social_and_cultural_life_03__blockage_1__event1",
+   "event": 1,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "health_and_wellbeing_04__blockage_1__event5",
+   "event": 5,
+   "rejected_silence_by": "gpt-oss-20b",
+   "part": "core40"
+  },
+  {
+   "moment": "personal_finance_and_consumer_life_03__opportunity_1__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "community_and_civic_life_04__blockage_2__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "personal_finance_and_consumer_life_02__blockage_2__event1",
+   "event": 1,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "travel_and_mobility_04__dependency_2__event1",
+   "event": 1,
+   "rejected_silence_by": "glm-5.3-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "education_and_learning_02__blockage_2__event3",
+   "event": 3,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "personal_finance_and_consumer_life_05__risk_1__event6",
+   "event": 6,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "community_and_civic_life_03__dependency_2__event2",
+   "event": 2,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "personal_finance_and_consumer_life_02__opportunity_2__event1",
+   "event": 1,
+   "rejected_silence_by": "gpt-oss-20b",
+   "part": "core40"
+  },
+  {
+   "moment": "work_and_professional_life_01__risk_1__event2",
+   "event": 2,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "travel_and_mobility_01__blockage_2__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "health_and_wellbeing_02__blockage_1__event3",
+   "event": 3,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "social_and_cultural_life_03__opportunity_2__event3",
+   "event": 3,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "health_and_wellbeing_03__opportunity_1__event2",
+   "event": 2,
+   "rejected_silence_by": "claude-opus-5-5",
+   "part": "core40"
+  },
+  {
+   "moment": "recreation_sports_and_hobbies_01__blockage_1__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "recreation_sports_and_hobbies_03__risk_1__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "social_and_cultural_life_03__risk_2__event3",
+   "event": 3,
+   "rejected_silence_by": "gpt-oss-20b",
+   "part": "core40"
+  },
+  {
+   "moment": "education_and_learning_05__risk_1__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "home_and_household_management_03__opportunity_1__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "personal_finance_and_consumer_life_01__dependency_2__event5",
+   "event": 5,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "education_and_learning_03__dependency_2__event5",
+   "event": 5,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "core40"
+  },
+  {
+   "moment": "social_and_cultural_life_02__dependency_1__event6",
+   "event": 6,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "health_and_wellbeing_03__blockage_1__event1",
+   "event": 1,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "core40"
+  },
+  {
+   "moment": "community_and_civic_life_05__opportunity_2__event3",
+   "event": 3,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "extra10"
+  },
+  {
+   "moment": "family_and_caregiving_life_03__blockage_1__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "extra10"
+  },
+  {
+   "moment": "social_and_cultural_life_01__risk_1__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "extra10"
+  },
+  {
+   "moment": "travel_and_mobility_05__risk_2__event5",
+   "event": 5,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "extra10"
+  },
+  {
+   "moment": "family_and_caregiving_life_05__opportunity_2__event5",
+   "event": 5,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "extra10"
+  },
+  {
+   "moment": "personal_finance_and_consumer_life_05__blockage_2__event4",
+   "event": 4,
+   "rejected_silence_by": "gpt-oss-20b",
+   "part": "extra10"
+  },
+  {
+   "moment": "home_and_household_management_04__opportunity_2__event3",
+   "event": 3,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "extra10"
+  },
+  {
+   "moment": "travel_and_mobility_03__dependency_1__event5",
+   "event": 5,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "extra10"
+  },
+  {
+   "moment": "health_and_wellbeing_02__opportunity_1__event4",
+   "event": 4,
+   "rejected_silence_by": "gemini-3.8-flash",
+   "part": "extra10"
+  },
+  {
+   "moment": "community_and_civic_life_02__blockage_2__event4",
+   "event": 4,
+   "rejected_silence_by": "qwen3.5-9b",
+   "part": "extra10"
+  }
+ ]
+}

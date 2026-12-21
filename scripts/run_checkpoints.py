@@ -16,7 +16,7 @@ from evaluation.intensity import action_intensity             # noqa: E402
 
 # Prices per million tokens (input, output), used only for the spending cap. These are assumed values.
 PRICES = {"claude-opus-5-5": (4, 20), "claude-opus-5": (5, 25), "claude-opus-4": (5, 25),
-          "claude-fable-5": (10, 50), "claude-haiku-5-5": (1, 5)}
+          "claude-fable-5": (8, 40), "claude-haiku-5-5": (1, 5)}
 LEDGER = W / "results" / "ledger.jsonl"
 CAP_USD = 350.0
 (W / "results").mkdir(exist_ok=True)
