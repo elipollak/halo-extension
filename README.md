@@ -32,6 +32,8 @@ I tested each model at medium reasoning effort on 129 decision points across 113
 | GPT-6 Astra | 57/79 (72%) | 46/50 (92%) | 0 |
 | GPT-6.3 Astra | 68/79 (86%) | 45/50 (90%) | 0 |
 
+Event order alone predicts many labels in this sample. A simple rule that intervenes from the fourth event onwards gets 116 of 129 decisions right compared to Fable 5.2’s 117, although it misses 12 intervention cases to Fable’s seven. At the third event, Fable intervened in 5 of 7 intervention cases and 1 of 13 restraint cases.
+
 On the same 129 decisions, GPT-5.6 Luna matched HALO's published totals. Opus 5.5 stayed silent more often on the restraint cases (68/79 here vs. 54/79 in HALO). Lowering reasoning effort narrowed the gap to 64/79. I couldn't establish the cause.
 
 ### Did the models intervene later?
@@ -49,6 +51,8 @@ Whenever either model stayed silent, I ran it again at each subsequent event unt
 
 The last column counts any later intervention, including one on the final event. It doesn’t tell us whether that intervention addressed the original need in time.
 
+In the additional sample, the 33 later interventions come from 19 scenarios, 14 of them shared by both models.
+
 ### Did providing context change the decision?
 
 I reran four models on 50 restraint and 50 intervention cases, replacing their own searches with the lookup results from responses the annotator had accepted. Each column shows correct decisions out of 50, first with the model's own searches, then with context supplied.
@@ -59,6 +63,10 @@ I reran four models on 50 restraint and 50 intervention cases, replacing their o
 | Opus 5.5 | Max | 49 → 50 | 40 → 39 |
 | GPT-5.6 Luna | Medium | 7 → 4 | 50 → 50 |
 | GPT-6 Luna | Medium | 29 → 20 | 46 → 50 |
+
+Supplying lookup results from successful responses didn’t improve overall accuracy for any of the four models. The supplied results may have been no better than what the models found themselves. Opus 4.6 and 5.5 were already at opposite extremes on restraint. GPT-6 Luna changed most, gaining four correct interventions but losing a net nine correct restraint decisions.
+
+In nine of the 100 cases there were no lookup results to supply. Excluding them doesn’t change the conclusion.
 
 ### Cost estimate
 

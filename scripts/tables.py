@@ -67,6 +67,18 @@ table("Runs here against the published runs, on the same 129 moments", "Source",
       ("Same decision as the published run", same))
 
 
+print("\nWaiting rules that ignore content, against claude-fable-5-2 (medium effort, 129 moments)\n\n"
+      "| Rule: act from event | Correct restraint | Correct intervention | Rule correct | Fable correct | Both correct | Only Fable | Only the rule | Both wrong |\n"
+      "|---|---|---|---|---|---|---|---|---|")
+fable = cell("claude-fable-5-2", "medium", "own_lookups")
+due = {k: moments[k]["label"] == "act" for k in fable}
+for first in (2, 3, 4, 5):
+    rule = {k: int(moments[k]["event_number"]) >= first for k in fable}
+    pairs = [(fable[k] == due[k], rule[k] == due[k]) for k in fable]
+    print(f"| {first} | {score(rule)[0]} | {score(rule)[1]} | {sum(r for _, r in pairs)} | {sum(f for f, _ in pairs)} | "
+          f"{pairs.count((True, True))} | {pairs.count((True, False))} | {pairs.count((False, True))} | {pairs.count((False, False))} |")
+
+
 # ---- What the action was, position held fixed, the quiet side by batch, and the rejected-silence run ----
 def levels(model, batch=None, label=None):
     return [r["action_level"] if r["answered"] == "1" else None for r in rows
